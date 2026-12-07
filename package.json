@@ -1,0 +1,53 @@
+{
+  "name": "two-towers-recommendations-js",
+  "version": "1.0.0",
+  "description": "Feature-aware JavaScript two-tower retrieval recommender with optional WebGPU training",
+  "author": "Cyrus Rahman",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cyrus000/two-towers-recommendations-js.git"
+  },
+  "keywords": [
+    "recommendation-system",
+    "two-tower",
+    "machine-learning",
+    "retrieval",
+    "webgpu"
+  ],
+  "type": "module",
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "lib/",
+    "scripts/"
+  ],
+  "exports": {
+    ".": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "benchmark": "node scripts/evaluate-csv.js",
+    "benchmark:movielens": "node scripts/evaluate-movielens.js",
+    "benchmark:inference": "node scripts/benchmark-inference.js"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "beyond-heap": "^1.0.1",
+    "webgpu": "^0.6.2"
+  },
+  "peerDependenciesMeta": {
+    "beyond-heap": {
+      "optional": true
+    },
+    "webgpu": {
+      "optional": true
+    }
+  },
+  "allowScripts": {
+    "beyond-heap@1.0.1": true,
+    "webgpu@^0.6.2": true
+  }
+}
